@@ -1,0 +1,7 @@
+Phần 1
+Việc lặp lại đoạn code model.addAttribute("categories", ...) trong cả 3 phương thức GET đang vi phạm nguyên tắc DRY (Don't Repeat Yourself)
+
+Rủi ro bảo trì:
+- Nếu sau này danh sách “Nhóm món ăn” thay đổi (ví dụ thêm "Khai vị"), ta phải sửa ở tất cả các phương thức.
+- Với 20 trang giao diện, việc sửa thủ công dễ dẫn đến thiếu sót, lỗi không đồng bộ và làm tăng chi phí bảo trì.
+- Controller trở nên cồng kềnh, khó đọc, khó mở rộng.
